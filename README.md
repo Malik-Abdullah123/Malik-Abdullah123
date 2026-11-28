@@ -42,13 +42,101 @@ I work on Machine Learning, Deep Learning, LLM applications, RAG pipelines, and 
 </p>
 
 
-## 💻 Featured Projects
 
-- YouTube RAG Chatbot
-- LangGraph Chatbot with Persistent Memory
-- Insurance Premium Prediction API
-- Duplicate Question Pairs Detector
-- Movie Recommender System
+<h2>🚀 Featured Projects</h2>
+
+<table>
+<tr>
+<td width="50%">
+
+<h3>🤖 YouTube RAG Chatbot</h3>
+<p>
+  <b>Python · LangChain · RAG</b>
+</p>
+<p>
+  Built a Retrieval-Augmented Generation chatbot
+  that answers questions using YouTube video content.
+</p>
+<a href="https://github.com/Malik-Abdullah123/youtube-ai-chatbot">
+  View Project →
+</a>
+
+</td>
+<td width="50%">
+
+<h3>🧠 LangGraph Chatbot</h3>
+<p>
+  <b>Python · LangGraph · SQLite</b>
+</p>
+<p>
+  Developed a conversational chatbot with persistent
+  memory for managing multi-turn conversations.
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+<h3>⚙️ Insurance Premium Prediction API</h3>
+<p>
+  <b>Python · FastAPI · Docker</b>
+</p>
+<p>
+  Built a machine learning prediction API using
+  FastAPI and Docker for application deployment.
+</p>
+
+</td>
+<td width="50%">
+
+<h3>🔍 Duplicate Question Pairs Detector</h3>
+<p>
+  <b>Python · NLP · Scikit-learn · Streamlit</b>
+</p>
+<p>
+  Developed a machine learning application to
+  identify duplicate question pairs using NLP.
+</p>
+<a href="https://github.com/Malik-Abdullah123/-Duplicate_Question_Pairs">
+  View Project →
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+<h3>🎬 Movie Recommender System</h3>
+<p>
+  <b>Python · Pandas · Scikit-learn</b>
+</p>
+<p>
+  Developed a content-based movie recommendation
+  system to suggest similar movies.
+</p>
+<a href="https://github.com/Malik-Abdullah123/movie-recommender-system">
+  View Project →
+</a>
+
+</td>
+<td width="50%">
+
+<h3>🚀 FastAPI Demo API</h3>
+<p>
+  <b>Python · FastAPI · REST API</b>
+</p>
+<p>
+  Built REST API endpoints with request validation,
+  structured JSON responses and API documentation.
+</p>
+
+</td>
+</tr>
+</table>
+
 
 ## 🏆 Achievement
 
