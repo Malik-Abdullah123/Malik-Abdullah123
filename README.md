@@ -238,22 +238,31 @@ and automatic API documentation.
 
 
 
-<h2>🏆 Achievements</h2>
 
-<div>
-  <h3>🥇 Winner — Speed Coding Hackathon</h3>
+<h2 align="center">🏆 Achievements & Awards</h2>
+
+<div align="center">
+
+  <h3>🥇 Speed Coding Hackathon Winner</h3>
+
+  <img src="https://img.shields.io/badge/ACHIEVEMENT-1st%20PLACE-gold?style=for-the-badge&logo=hackthebox&logoColor=white" />
+
+  <br/><br/>
 
   <p>
-    Secured 1st Position in the Speed Coding Hackathon
-    organized by the University of Lahore.
+    Proud to be the <strong>Winner</strong> of the
+    <strong>Speed Coding Hackathon</strong>
+    organized at the <strong>University of Lahore</strong>.
   </p>
 
-  <p><strong>Organization:</strong> University of Lahore</p>
+  <br/>
 
-  <a href="https://lnkd.in/p/dTJw4w7T" target="_blank">
-    View Achievement →
+  <a href="https://lnkd.in/p/dTJw4w7T">
+    <img src="https://img.shields.io/badge/View%20Achievement-LinkedIn-blue?style=for-the-badge&logo=linkedin" />
   </a>
+
 </div>
+
 
 
 
