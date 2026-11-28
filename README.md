@@ -1,19 +1,51 @@
 
-# Hi, I'm Abdullah 👋
+<h1 align="center">Hi, I'm Abdullah 👋</h1>
 
-### AI Engineer in Progress | Machine Learning | Generative AI | Python
+<h3 align="center">
+  AI Engineer in Progress | Machine Learning | Generative AI
+</h3>
 
-I'm a Computer Science student at the University of Lahore, passionate about building practical AI applications and intelligent systems.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Expert-blue?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Developer-orange?style=flat" />
+  <img src="https://img.shields.io/badge/Generative%20AI-Enthusiast-purple?style=flat" />
+  <img src="https://img.shields.io/badge/LangChain-LangGraph-green?style=flat" />
+</p>
 
-I work on Machine Learning, Deep Learning, LLM applications, RAG pipelines, and AI-powered backends.
+---
+
+## 👨‍💻 About Me
+
+I'm a **5th Semester Computer Science student** at the
+**University of Lahore**, passionate about building practical
+AI applications and intelligent systems.
+
+- 🎓 BS Computer Science | University of Lahore
+- 📊 CGPA: 3.85 / 4.00
+- 🤖 Interested in AI Engineering and Generative AI.
+- 🧠 Working with Machine Learning, Deep Learning and LLMs.
+- ⚡ Building intelligent applications using modern AI technologies.
+- 🚀 Focused on turning AI concepts into real-world products.
+
+---
 
 ## 🚀 What I'm Working On
 
-- Building LLM applications using LangChain and LangGraph.
-- Developing RAG-based applications.
-- Exploring AI Agents and Model Context Protocol (MCP).
-- Building backend services using FastAPI.
-- Improving my Machine Learning and Deep Learning skills.
+- 🔗 Building LLM applications using **LangChain and LangGraph**.
+- 📚 Developing **Retrieval-Augmented Generation (RAG)** applications.
+- 🤖 Exploring **AI Agents and Model Context Protocol (MCP)**.
+- ⚙️ Building AI-powered backend services using **FastAPI**.
+- 🧠 Improving my Machine Learning and Deep Learning skills.
+- 🐳 Learning Docker and AI application deployment.
+
+---
+
+## 🎯 My Goal
+
+To become a skilled **AI Engineer** by building scalable,
+intelligent, and practical AI-powered applications.
+
+
 
 
 <h2>🛠️ Tech Stack</h2>
