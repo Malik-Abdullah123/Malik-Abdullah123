@@ -1,49 +1,71 @@
 
-<h1 align="center">Hi, I'm Abdullah 👋</h1>
+<div align="center">
 
-<h3 align="center">
-  AI Engineer in Progress | Machine Learning | Generative AI
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Abdullah&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20in%20Progress&descAlignY=58&descSize=20" width="100%" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-Expert-blue?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-Developer-orange?style=flat" />
-  <img src="https://img.shields.io/badge/Generative%20AI-Enthusiast-purple?style=flat" />
-  <img src="https://img.shields.io/badge/LangChain-LangGraph-green?style=flat" />
-</p>
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Machine+Learning+Enthusiast;Generative+AI+Developer;Building+LLM+%26+RAG+Applications;Exploring+AI+Agents+%26+MCP" />
+</a>
+
+<br/>
+
+🎓 BS Computer Science | University of Lahore  
+📚 5th Semester | CGPA: 3.85 / 4.00  
+📍 Lahore, Pakistan
+
+<br/>
+
+<a href="https://github.com/Malik-Abdullah123">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/malik-abdullah-511a27374">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **5th Semester Computer Science student** at the
-**University of Lahore**, passionate about building practical
-AI applications and intelligent systems.
+I'm a Computer Science student passionate about building intelligent applications and solving real-world problems using Artificial Intelligence.
 
-- 🎓 BS Computer Science | University of Lahore
-- 📊 CGPA: 3.85 / 4.00
-- 🤖 Interested in AI Engineering and Generative AI.
-- 🧠 Working with Machine Learning, Deep Learning and LLMs.
-- ⚡ Building intelligent applications using modern AI technologies.
-- 🚀 Focused on turning AI concepts into real-world products.
+My interests include Machine Learning, Deep Learning, Generative AI, and AI Engineering. I enjoy turning AI concepts into practical applications using modern tools and frameworks.
 
----
-
-## 🚀 What I'm Working On
-
-- 🔗 Building LLM applications using **LangChain and LangGraph**.
-- 📚 Developing **Retrieval-Augmented Generation (RAG)** applications.
-- 🤖 Exploring **AI Agents and Model Context Protocol (MCP)**.
-- ⚙️ Building AI-powered backend services using **FastAPI**.
-- 🧠 Improving my Machine Learning and Deep Learning skills.
-- 🐳 Learning Docker and AI application deployment.
+- 🤖 Exploring Generative AI and LLM Applications.
+- 🔗 Building applications with LangChain and LangGraph.
+- 📚 Developing RAG-based intelligent systems.
+- ⚡ Exploring AI Agents and Model Context Protocol (MCP).
+- ⚙️ Developing AI-powered backends using FastAPI.
 
 ---
 
-## 🎯 My Goal
+## 🚀 Currently Working On
 
-To become a skilled **AI Engineer** by building scalable,
-intelligent, and practical AI-powered applications.
+<div align="center">
+
+| Area | Focus |
+|:---:|:---|
+| 🧠 Machine Learning | Model Building & Evaluation |
+| 🔥 Deep Learning | Neural Networks & LSTMs |
+| 🤖 Generative AI | LLMs & Prompt Engineering |
+| 🔗 AI Frameworks | LangChain & LangGraph |
+| 📚 RAG | Document-based Question Answering |
+| ⚙️ Backend | Python & FastAPI |
+| 🐳 Deployment | Docker & APIs |
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Building Today, Innovating Tomorrow.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" width="100%"/>
+
+</div>
+
 
 
 
