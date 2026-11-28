@@ -23,10 +23,13 @@ I work on Machine Learning, Deep Learning, LLM applications, RAG pipelines, and 
   <img src="https://skillicons.dev/icons?i=python,cpp" />
 </p>
 
+
 <h3>📊 Machine Learning & Deep Learning</h3>
+
 <p>
   <img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib,sklearn,pytorch,tensorflow" />
 </p>
+
 
 <h3>🤖 Generative AI</h3>
 <p>
