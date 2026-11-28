@@ -237,28 +237,24 @@ and automatic API documentation.
 
 
 
-<section id="achievements">
-    <h2>Achievements</h2>
 
-    <div class="achievement-card">
-        <h3>🏆 Winner — Speed Coding Hackathon</h3>
+<h2>🏆 Achievements</h2>
 
-        <p>
-            Secured 1st Position in the Speed Coding Hackathon
-            organized at the University of Lahore.
-        </p>
+<div>
+  <h3>🥇 Winner — Speed Coding Hackathon</h3>
 
-        <p>
-            <strong>Organization:</strong> University of Lahore
-        </p>
+  <p>
+    Secured 1st Position in the Speed Coding Hackathon
+    organized by the University of Lahore.
+  </p>
 
-        <a href="https://lnkd.in/p/dTJw4w7T"
-           target="_blank"
-           rel="noopener noreferrer">
-            View Achievement →
-        </a>
-    </div>
-</section>
+  <p><strong>Organization:</strong> University of Lahore</p>
+
+  <a href="https://lnkd.in/p/dTJw4w7T" target="_blank">
+    View Achievement →
+  </a>
+</div>
+
 
 
 ## 🎓 Education
