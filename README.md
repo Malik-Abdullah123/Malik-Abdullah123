@@ -15,8 +15,6 @@ I work on Machine Learning, Deep Learning, LLM applications, RAG pipelines, and 
 - Building backend services using FastAPI.
 - Improving my Machine Learning and Deep Learning skills.
 
-## 🛠️ Tech Stack
-
 
 <h2>🛠️ Tech Stack</h2>
 
