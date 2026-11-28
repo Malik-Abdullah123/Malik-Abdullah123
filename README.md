@@ -236,9 +236,30 @@ and automatic API documentation.
 
 
 
-## 🏆 Achievement
 
-- Winner — Speed Coding Hackathon, University of Lahore
+<section id="achievements">
+    <h2>Achievements</h2>
+
+    <div class="achievement-card">
+        <h3>🏆 Winner — Speed Coding Hackathon</h3>
+
+        <p>
+            Secured 1st Position in the Speed Coding Hackathon
+            organized at the University of Lahore.
+        </p>
+
+        <p>
+            <strong>Organization:</strong> University of Lahore
+        </p>
+
+        <a href="https://lnkd.in/p/dTJw4w7T"
+           target="_blank"
+           rel="noopener noreferrer">
+            View Achievement →
+        </a>
+    </div>
+</section>
+
 
 ## 🎓 Education
 
