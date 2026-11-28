@@ -1,148 +1,185 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&text=ABDULLAH&fontSize=65&fontColor=ffffff&stroke=36BCF7&strokeWidth=2&animation=fadeIn&color=0:090979,50:16164A,100:000000" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050816,40:111B40,75:312E81,100:06B6D4&text=ABDULLAH&fontSize=72&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20BUILDING%20INTELLIGENT%20SYSTEMS&descSize=16&descAlignY=58&animation=fadeIn"/>
 
-### AI ENGINEER IN PROGRESS | GENERATIVE AI | MACHINE LEARNING
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+Intelligent+AI+Applications;Exploring+LLMs+%26+AI+Agents;LangChain+%7C+LangGraph+%7C+MCP;Turning+Ideas+Into+Real+World+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=67E8F9&center=true&vCenter=true&width=750&lines=Machine+Learning+%26+Deep+Learning;Generative+AI+%26+LLM+Applications;LangChain+%7C+LangGraph+%7C+MCP;Building+AI+Agents+%26+RAG+Systems;Turning+Ideas+Into+Intelligent+Products"/>
 
 <br/>
 
-<a href="https://github.com/Malik-Abdullah123"><img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/malik-abdullah-511a27374"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:70172138@student.uol.edu.pk"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/Malik-Abdullah123"><img src="https://img.shields.io/badge/GITHUB-050816?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/malik-abdullah-511a27374"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:70172138@student.uol.edu.pk"><img src="https://img.shields.io/badge/EMAIL-DC2626?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Malik-Abdullah123&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=Malik-Abdullah123&label=PROFILE%20VISITORS&color=7C3AED&style=for-the-badge"/>
 
 <br/><br/>
 
-🎓 BS Computer Science | University of Lahore  
-📚 5th Semester | CGPA: 3.85 / 4.00  
+**BS Computer Science** &nbsp; • &nbsp; **University of Lahore**  
+**5th Semester** &nbsp; • &nbsp; **CGPA 3.85 / 4.00**  
 📍 Lahore, Pakistan
 
 </div>
 
----
-
-## ◈ ABOUT ME
-
-<img align="right" width="230" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
-
-Hey! I'm **Abdullah**, a Computer Science student passionate about Artificial Intelligence and building intelligent software applications.
-
-My journey focuses on combining Machine Learning, Deep Learning, Generative AI, and backend development to create practical AI-powered solutions.
-
-I enjoy exploring new technologies, solving challenging problems, and transforming concepts into working products.
-
-**What I Do:**
-
-- 🤖 Build Generative AI and LLM-powered applications.
-- 🔗 Develop AI workflows using LangChain and LangGraph.
-- 📚 Design Retrieval-Augmented Generation (RAG) systems.
-- ⚡ Explore AI Agents, Tool Calling and MCP.
-- 🧠 Study Machine Learning and Deep Learning.
-- ⚙️ Develop scalable AI backends using FastAPI.
-
-<br clear="right"/>
-
----
-
-## ◈ MY DEVELOPMENT JOURNEY
+<br/>
 
 <div align="center">
 
-| DOMAIN | CURRENT FOCUS |
-|:---:|:---|
-| 🧠 Machine Learning | Algorithms, Training & Evaluation |
-| 🔥 Deep Learning | ANN, CNN, RNN & LSTM |
-| 🤖 Generative AI | LLMs, Prompt Engineering & Tool Calling |
-| 🔗 AI Frameworks | LangChain & LangGraph |
-| 📚 RAG Systems | Retrieval & Context-Aware Generation |
-| ⚡ AI Agents | Agentic Workflows & MCP |
-| ⚙️ Backend | Python, FastAPI & REST APIs |
-| 🐳 Deployment | Docker & Containerization |
+# ✦ WHO AM I?
+
+*Curious mind. Creative builder. Future AI Engineer.*
+
+</div>
+
+I'm Abdullah, a Computer Science student passionate about designing and developing intelligent applications using Artificial Intelligence.
+
+I focus on combining Machine Learning, Deep Learning, Generative AI, and backend engineering to transform ideas into practical software products.
+
+I enjoy experimenting with emerging technologies, exploring intelligent systems, and continuously improving my engineering skills.
+
+<br/>
+
+<div align="center">
+
+| 🧠 INTELLIGENCE | 🤖 GENERATIVE AI | ⚡ ENGINEERING |
+|:---:|:---:|:---:|
+| Machine Learning | LLM Applications | FastAPI |
+| Deep Learning | RAG Systems | REST APIs |
+| Neural Networks | AI Agents | Docker |
 
 </div>
 
 ---
 
-## ◈ TECH STACK & TECHNOLOGIES
+<div align="center">
 
-### 💻 Programming Languages
+# ✦ WHAT I'M BUILDING
+
+*Exploring technologies. Building systems. Creating impact.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🧠 Machine Learning
+
+Model development, training, algorithms and evaluation.
+
+</td>
+<td width="50%" align="center">
+
+### 🔥 Deep Learning
+
+ANN, CNN, RNN, LSTM and neural network architectures.
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### 🤖 Generative AI
+
+LLMs, prompt engineering, tool calling and AI applications.
+
+</td>
+<td width="50%" align="center">
+
+### 🔗 Agentic AI
+
+LangGraph, AI agents, MCP and intelligent workflows.
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### 📚 RAG Engineering
+
+Document retrieval, embeddings and contextual generation.
+
+</td>
+<td width="50%" align="center">
+
+### ⚙️ Backend Engineering
+
+FastAPI, REST APIs, databases and Docker.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+# ✦ TECHNOLOGY UNIVERSE
+
+*The tools and technologies I use to bring ideas to life.*
+
+</div>
+
+### 01 / Programming
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=python,cpp" height="48"/>
+<img src="https://img.shields.io/badge/SQL-2563EB?style=for-the-badge&logo=databricks&logoColor=white"/>
 </p>
 
-### 📊 Machine Learning & Data Science
+### 02 / Data Science & Machine Learning
 
 <p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn" height="48"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 </p>
 
-**Algorithms & Concepts**
+`Linear Regression` · `Logistic Regression` · `KNN` · `Decision Trees` · `Random Forest` · `Model Evaluation`
 
-`Linear Regression` `Logistic Regression` `KNN` `Decision Trees` `Random Forest` `Model Evaluation`
-
-### 🧠 Deep Learning
+### 03 / Deep Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" height="48"/>
 <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
 </p>
 
-**Architectures**
+`ANN` · `CNN` · `RNN` · `LSTM` · `Neural Networks`
 
-`ANN` `CNN` `RNN` `LSTM` `Neural Networks`
-
-### 🤖 Generative AI & LLM Engineering
+### 04 / Generative AI & Agentic Systems
 
 <p>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangGraph-334155?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MCP-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Prompt_Engineering-0891B2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Tool_Calling-4338CA?style=for-the-badge"/>
 </p>
 
-### 🌐 Backend & Web Development
+### 05 / Backend & Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,html,css"/>
-</p>
-
-### 🗄️ Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite"/>
-<img src="https://img.shields.io/badge/Oracle_Database-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,html,css,mysql,mongodb,sqlite" height="48"/>
+<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
 <img src="https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
 <img src="https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
 </p>
 
-### 🛠️ Developer Tools & Platforms
+### 06 / Developer Ecosystem
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,pycharm"/>
-<img src="https://img.shields.io/badge/Git_LFS-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python_Virtual_Environments-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,pycharm" height="48"/>
 </p>
 
 ---
 
-## ◈ FEATURED PROJECTS
-
 <div align="center">
 
-*Some of the applications and intelligent systems I've been building.*
+# ✦ SELECTED WORKS
+
+*Ideas transformed into working applications.*
 
 </div>
 
@@ -150,100 +187,90 @@ I enjoy exploring new technologies, solving challenging problems, and transformi
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 YouTube RAG Chatbot
+<h3>01. 🤖 YouTube RAG Chatbot</h3>
 
 <img src="https://img.shields.io/badge/GENERATIVE_AI-7C3AED?style=flat-square"/>
 
-An AI-powered chatbot that retrieves information from YouTube video content and generates context-aware answers using Retrieval-Augmented Generation.
+An intelligent chatbot that understands YouTube video content and generates context-aware answers using Retrieval-Augmented Generation.
 
-**Tech Stack**
+**Built with**
 
 `Python` `LangChain` `RAG`
 
-<a href="https://github.com/Malik-Abdullah123/youtube-ai-chatbot">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
+<a href="https://github.com/Malik-Abdullah123/youtube-ai-chatbot">↗ Explore Project</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 LangGraph PDF Chatbot
+<h3>02. 🧠 LangGraph PDF Chatbot</h3>
 
 <img src="https://img.shields.io/badge/AGENTIC_AI-2563EB?style=flat-square"/>
 
-Conversational AI system featuring PDF-based RAG, multiple chat sessions, SQLite persistent memory, tool calling, web search and MCP integration.
+A conversational AI system featuring PDF-based RAG, multiple chat sessions, persistent SQLite memory, web search, tool calling and MCP integration.
 
-**Tech Stack**
+**Built with**
 
-`LangGraph` `LangChain` `Streamlit` `SQLite` `MCP`
+`LangGraph` `LangChain` `Streamlit` `MCP`
 
-<a href="https://github.com/Malik-Abdullah123/Langgraph_chatbot-">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
+<a href="https://github.com/Malik-Abdullah123/Langgraph_chatbot-">↗ Explore Project</a>
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### ⚙️ Insurance Premium Prediction API
+<h3>03. ⚙️ Insurance Premium Prediction API</h3>
 
-<img src="https://img.shields.io/badge/MACHINE_LEARNING-059669?style=flat-square"/>
+<img src="https://img.shields.io/badge/ML_ENGINEERING-059669?style=flat-square"/>
 
-A machine learning prediction application exposed through a FastAPI backend and containerized using Docker.
+A machine learning prediction system exposed through a FastAPI backend and packaged using Docker.
 
-**Tech Stack**
+**Built with**
 
 `Python` `Scikit-learn` `FastAPI` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-### 🔍 Duplicate Question Pairs Detector
+<h3>04. 🔍 Duplicate Question Detector</h3>
 
 <img src="https://img.shields.io/badge/NLP_APPLICATION-D97706?style=flat-square"/>
 
-Machine learning application that identifies semantically similar and duplicate question pairs using NLP and text classification.
+A machine learning application that identifies semantically similar and duplicate question pairs using NLP and text classification.
 
-**Tech Stack**
+**Built with**
 
 `Python` `NLP` `Scikit-learn` `Streamlit`
 
-<a href="https://github.com/Malik-Abdullah123/-Duplicate_Question_Pairs">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
+<a href="https://github.com/Malik-Abdullah123/-Duplicate_Question_Pairs">↗ Explore Project</a>
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### 🎬 Movie Recommender System
+<h3>05. 🎬 Movie Recommender System</h3>
 
 <img src="https://img.shields.io/badge/RECOMMENDATION_SYSTEM-0891B2?style=flat-square"/>
 
-Content-based recommendation engine that suggests similar movies using dataset features and machine learning techniques.
+A content-based movie recommendation engine that suggests similar movies using dataset features and machine learning techniques.
 
-**Tech Stack**
+**Built with**
 
 `Python` `Pandas` `Scikit-learn`
 
-<a href="https://github.com/Malik-Abdullah123/movie-recommender-system">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
+<a href="https://github.com/Malik-Abdullah123/movie-recommender-system">↗ Explore Project</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🚀 FastAPI Demo API
+<h3>06. 🚀 FastAPI Demo API</h3>
 
-<img src="https://img.shields.io/badge/BACKEND_DEVELOPMENT-0D9488?style=flat-square"/>
+<img src="https://img.shields.io/badge/BACKEND_ENGINEERING-0D9488?style=flat-square"/>
 
-REST API implementation featuring endpoint development, request validation, structured JSON responses and automatic API documentation.
+A REST API implementation featuring endpoint development, request validation, structured JSON responses and automatic API documentation.
 
-**Tech Stack**
+**Built with**
 
 `Python` `FastAPI` `REST APIs`
 
@@ -253,9 +280,13 @@ REST API implementation featuring endpoint development, request validation, stru
 
 ---
 
-## ◈ GITHUB ANALYTICS
-
 <div align="center">
+
+# ✦ GITHUB ACTIVITY
+
+*Consistency, curiosity and continuous improvement.*
+
+<br/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Malik-Abdullah123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github"/>
 
@@ -267,37 +298,35 @@ REST API implementation featuring endpoint development, request validation, stru
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Malik-Abdullah123&theme=tokyo-night&hide_border=true&area=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Malik-Abdullah123&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
 ---
 
-## ◈ ACHIEVEMENTS & RECOGNITION
-
 <div align="center">
 
-<img src="https://img.shields.io/badge/1ST_PLACE-SPEED_CODING_HACKATHON-FFD700?style=for-the-badge&logo=hackthebox&logoColor=black"/>
+# ✦ ACHIEVEMENTS
 
-### 🥇 Speed Coding Hackathon Winner
+<img src="https://img.shields.io/badge/🥇_FIRST_PLACE-SPEED_CODING_HACKATHON-FFD700?style=for-the-badge&labelColor=111827"/>
+
+### Speed Coding Hackathon Winner
 
 **University of Lahore**
 
-Proud to be the winner of the Speed Coding Hackathon organized at the University of Lahore.
+Proud winner of the Speed Coding Hackathon organized at the University of Lahore.
 
 <br/>
 
-<a href="https://lnkd.in/p/dTJw4w7T">
-<img src="https://img.shields.io/badge/VIEW_ACHIEVEMENT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<a href="https://lnkd.in/p/dTJw4w7T">↗ View Achievement on LinkedIn</a>
 
 </div>
 
 ---
 
-## ◈ EDUCATION
-
 <div align="center">
+
+# ✦ EDUCATION
 
 ### 🎓 Bachelor of Science in Computer Science
 
@@ -311,26 +340,20 @@ Proud to be the winner of the Speed Coding Hackathon organized at the University
 
 ---
 
-## ◈ LET'S CONNECT
-
 <div align="center">
 
-### Have an interesting AI idea? Let's build something amazing!
+# ✦ LET'S BUILD THE FUTURE
 
-<a href="https://github.com/Malik-Abdullah123">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/malik-abdullah-511a27374">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:70172138@student.uol.edu.pk">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+### Open to learning, collaboration and exciting AI opportunities.
+
+<a href="https://github.com/Malik-Abdullah123"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/malik-abdullah-511a27374"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:70172138@student.uol.edu.pk"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
 
-**💡 Building Today. Innovating Tomorrow.**
+**Building Today. Innovating Tomorrow.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:16164A,100:090979&height=120&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:06B6D4,40:312E81,100:050816"/>
 
 </div>
