@@ -43,99 +43,152 @@ I work on Machine Learning, Deep Learning, LLM applications, RAG pipelines, and 
 
 
 
-<h2>🚀 Featured Projects</h2>
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<p align="center">
+  <i>Building practical AI applications, intelligent systems and backend solutions.</i>
+</p>
+
+<br/>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 <h3>🤖 YouTube RAG Chatbot</h3>
+
 <p>
-  <b>Python · LangChain · RAG</b>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/>
+  <img src="https://img.shields.io/badge/RAG-6A5ACD?style=flat-square"/>
 </p>
+
 <p>
-  Built a Retrieval-Augmented Generation chatbot
-  that answers questions using YouTube video content.
+AI chatbot that retrieves information from YouTube
+video content and generates context-aware answers
+using Retrieval-Augmented Generation.
 </p>
+
 <a href="https://github.com/Malik-Abdullah123/youtube-ai-chatbot">
-  View Project →
+  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-<h3>🧠 LangGraph Chatbot</h3>
+<h3>🧠 LangGraph PDF Chatbot</h3>
+
 <p>
-  <b>Python · LangGraph · SQLite</b>
+  <img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/MCP-333333?style=flat-square"/>
 </p>
+
 <p>
-  Developed a conversational chatbot with persistent
-  memory for managing multi-turn conversations.
+Conversational AI application featuring PDF-based RAG,
+multiple chat sessions, SQLite persistent memory,
+tool calling, web search and MCP integration.
 </p>
+
+<a href="https://github.com/Malik-Abdullah123/Langgraph_chatbot-">
+  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
+</a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 <h3>⚙️ Insurance Premium Prediction API</h3>
+
 <p>
-  <b>Python · FastAPI · Docker</b>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 </p>
+
 <p>
-  Built a machine learning prediction API using
-  FastAPI and Docker for application deployment.
+Machine learning prediction application exposed
+through a FastAPI backend and containerized
+using Docker.
 </p>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 <h3>🔍 Duplicate Question Pairs Detector</h3>
+
 <p>
-  <b>Python · NLP · Scikit-learn · Streamlit</b>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/NLP-6A5ACD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square"/>
 </p>
+
 <p>
-  Developed a machine learning application to
-  identify duplicate question pairs using NLP.
+Machine learning application that identifies
+semantically similar and duplicate question pairs
+using NLP and text classification.
 </p>
+
 <a href="https://github.com/Malik-Abdullah123/-Duplicate_Question_Pairs">
-  View Project →
+  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 <h3>🎬 Movie Recommender System</h3>
+
 <p>
-  <b>Python · Pandas · Scikit-learn</b>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square"/>
 </p>
+
 <p>
-  Developed a content-based movie recommendation
-  system to suggest similar movies.
+Content-based recommendation engine that suggests
+similar movies using dataset features and
+machine learning techniques.
 </p>
+
 <a href="https://github.com/Malik-Abdullah123/movie-recommender-system">
-  View Project →
+  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
 </a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 <h3>🚀 FastAPI Demo API</h3>
+
 <p>
-  <b>Python · FastAPI · REST API</b>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=flat-square"/>
 </p>
+
 <p>
-  Built REST API endpoints with request validation,
-  structured JSON responses and API documentation.
+REST API implementation featuring endpoint development,
+request validation, structured JSON responses
+and automatic API documentation.
 </p>
 
 </td>
 </tr>
 </table>
+
+<br/>
+
+<p align="center">
+  <b>💡 Passionate about building AI-powered products and intelligent systems.</b>
+</p>
+
 
 
 ## 🏆 Achievement
