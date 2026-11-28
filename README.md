@@ -266,10 +266,23 @@ and automatic API documentation.
 
 
 
-## 🎓 Education
 
-BS Computer Science  
-University of Lahore
+<h2 align="center">🎓 Education</h2>
+
+<div align="center">
+
+  <h3>Bachelor of Science in Computer Science (BSCS)</h3>
+
+  <p>
+    <strong>University of Lahore</strong>
+  </p>
+
+  <img src="https://img.shields.io/badge/Program-BS%20Computer%20Science-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Semester-5th-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CGPA-3.85%2F4.00-gold?style=for-the-badge" />
+
+</div>
+
 
 ## 🤝 Connect With Me
 
