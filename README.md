@@ -18,36 +18,78 @@ I work on Machine Learning, Deep Learning, LLM applications, RAG pipelines, and 
 
 <h2>🛠️ Tech Stack</h2>
 
-<h3>💻 Programming Languages</h3>
+<h2>💻 Programming</h2>
 <p>
   <img src="https://skillicons.dev/icons?i=python,cpp" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
 </p>
 
-
-<h3>📊 Machine Learning & Deep Learning</h3>
-
+<h2>📊 Machine Learning</h2>
 <p>
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib,sklearn,pytorch,tensorflow" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Linear_Regression-2E8B57?style=flat-square" />
+  <img src="https://img.shields.io/badge/Logistic_Regression-2E8B57?style=flat-square" />
+  <img src="https://img.shields.io/badge/KNN-2E8B57?style=flat-square" />
+  <img src="https://img.shields.io/badge/Decision_Trees-2E8B57?style=flat-square" />
+  <img src="https://img.shields.io/badge/Random_Forest-2E8B57?style=flat-square" />
+  <img src="https://img.shields.io/badge/Model_Evaluation-2E8B57?style=flat-square" />
 </p>
 
+<h2>🧠 Deep Learning</h2>
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/ANN-8A2BE2?style=flat-square" />
+  <img src="https://img.shields.io/badge/CNN-8A2BE2?style=flat-square" />
+  <img src="https://img.shields.io/badge/RNN-8A2BE2?style=flat-square" />
+  <img src="https://img.shields.io/badge/LSTM-8A2BE2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Neural_Networks-8A2BE2?style=flat-square" />
+</p>
 
-<h3>🤖 Generative AI</h3>
+<h2>🤖 Generative AI</h2>
 <p>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MCP-333333?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MCP-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tool_Calling-6A5ACD?style=for-the-badge" />
 </p>
 
-<h3>⚙️ Backend, Databases & Tools</h3>
+<h2>🌐 Backend & Web</h2>
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,mysql,mongodb,docker,git,github" />
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,html,css" />
+</p>
+
+<h2>🗄️ Databases</h2>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" />
+  <img src="https://img.shields.io/badge/Oracle_Database-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+</p>
+
+<h2>🛠️ Tools & Platforms</h2>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker" />
+  <img src="https://img.shields.io/badge/Git_LFS-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Virtual_Environments-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/pip-3776AB?style=for-the-badge&logo=pypi&logoColor=white" />
 </p>
 
 
 
 
-<h2 align="center">🚀 Featured Projects</h2>
+
+<h2 align="center"> Featured Projects</h2>
 
 <p align="center">
   <i>Building practical AI applications, intelligent systems and backend solutions.</i>
