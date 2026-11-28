@@ -6,7 +6,6 @@
 
 <br/><br/>
 
-<a href="https://malik-abdullah123.github.io"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-8B5CF6?style=for-the-badge"/></a>
 <a href="https://github.com/Malik-Abdullah123"><img src="https://img.shields.io/badge/GitHub-Malik--Abdullah123-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/malik-abdullah-511a27374"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:70172138@student.uol.edu.pk"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -208,7 +207,6 @@ REST API with request validation, structured JSON responses and auto-generated d
 
 *Open to AI/ML internships and collaborations.*
 
-<a href="https://malik-abdullah123.github.io"><img src="https://img.shields.io/badge/🌐_Portfolio-8B5CF6?style=for-the-badge"/></a>
 <a href="https://github.com/Malik-Abdullah123"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/malik-abdullah-511a27374"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:70172138@student.uol.edu.pk"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
